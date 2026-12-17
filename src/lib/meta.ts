@@ -5,7 +5,7 @@ import { createClient } from "@supabase/supabase-js";
 
 export const GRAPH = "https://graph.facebook.com/v26.0";
 export const META_SCOPES = [
-  "pages_show_list", "pages_read_engagement", "pages_manage_engagement", "read_insights",
+  "pages_show_list", "pages_read_engagement", "pages_manage_engagement", "pages_manage_posts", "read_insights",
   "instagram_basic", "instagram_manage_insights", "business_management",
 ];
 const PROVIDER = "meta";
